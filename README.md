@@ -1,127 +1,131 @@
-# Brightcore Solutions Ltd – Expense Analysis Dashboard
+# Brightcore Solutions Ltd. — Expense Analysis Dashboard
 
 ## Project Overview
-This project analyzes the operational expenses of Brightcore Solutions Ltd to understand spending patterns, payment efficiency, vendor dependency, and departmental cost distribution.
 
-The goal of the analysis is to provide management with insights into how company resources are being spent, identify areas of cost concentration, and highlight potential opportunities for financial optimization.
+This project analyses operational expense information for Brightcore Solutions Ltd. using Power BI, Excel and DAX.
 
-The analysis was performed using **Power BI**, where raw expense transaction data was transformed into an interactive dashboard for decision-making.
+The objective is to examine company spending patterns, payment status, departmental cost distribution, vendor concentration and monthly expense trends.
 
----
+The analysis is designed to provide management with clearer visibility into operational expenditure and support evidence-based financial and resource-allocation decisions.
 
 ## Business Problem
 
-Companies often struggle with tracking operational expenses across multiple departments, vendors, and payment channels.
+Businesses incur expenses across departments, vendors, cost centres and payment channels.
 
-This analysis addresses key financial questions such as:
+Without organised reporting, management may struggle to identify major spending areas, monitor outstanding obligations and understand changes in expenditure.
 
-- Which departments contribute most to company expenses?
-- How much of the company’s expenses are still unpaid?
-- Which vendors receive the highest payments?
-- How do expenses fluctuate throughout the year?
-- What cost centers are responsible for the largest share of spending?
+This project addresses the following business questions:
 
----
-
-## Business Questions Answered
-
-1. What is the **total operational expense** incurred by Brightcore Solutions?
-2. What percentage of expenses have been **paid vs pending**?
-3. Which **department contributes the most to expenses**?
-4. Which **vendors receive the highest payments**?
-5. How do **monthly expenses trend throughout the year**?
-6. Which **cost centers are responsible for the largest spending**?
-
----
+- What is the total recorded expense?
+- How much has been paid and how much remains pending?
+- Which departments account for the largest share of expenses?
+- Which vendors account for the highest spending?
+- How do expenses change over time?
+- Which cost centres contribute most to expenditure?
 
 ## Dataset Description
 
-The dataset represents expense transactions recorded by the company.
-
-Key fields include:
+The project documentation describes an expense transaction dataset with fields including:
 
 - Transaction ID
 - Department
 - Vendor
-- Payment Status (Paid / Pending)
-- Payment Method (Cash / Card / Transfer)
-- Cost Center
+- Payment Status
+- Payment Method
+- Cost Centre
 - Expense Amount
 - Expense Date
 
----
+The underlying transaction dataset is not currently included in the public repository.
 
-## Data Preparation
+## Tools and Technologies
 
-The following steps were performed before analysis:
-
-- Removed incomplete or inconsistent records
-- Converted expense values into numeric format
-- Standardized department and vendor naming
-- Created calculated measures in Power BI for:
-  - Total Expense
-  - Paid Expense
-  - Pending Expense
-  - Monthly Expense Trend
-  - Expense Growth %
-
----
-
-## Key Metrics (KPIs)
-
-The dashboard tracks the following KPIs:
-
-- **Total Expense:** ₦1.55bn
-- **Total Paid Expense:** ₦578.80M
-- **Total Pending Expense:** ₦966.95M
-- **Pending Expense Percentage:** 62.56%
-- **Monthly Expense Growth:** 9%
-
----
-
-## Dashboard Insights
-
-### 1. Department Spending
-Operations and IT departments account for **77% of total expenses**, indicating that these areas drive the majority of operational costs.
-
-### 2. Payment Status
-Approximately **62.56% of expenses are still pending**, which may indicate delayed payments or outstanding financial obligations.
-
-### 3. Vendor Dependency
-The company spends the most on **Local ISP, Google Cloud, and Generator Fuel**, highlighting reliance on technology infrastructure and operational utilities.
-
-### 4. Expense Trend
-Expenses peaked in **May**, suggesting either a major operational investment or seasonal activity.
-
-Further investigation into May transactions may reveal the reason for the spike.
-
----
-
-## Tools Used
-
-- Power BI
-- Excel
+- Microsoft Power BI
+- Microsoft Excel
 - DAX (Data Analysis Expressions)
 
----
+## Data Preparation and Analysis
 
-## Business Impact
+The documented preparation process included:
 
-This dashboard enables management to:
+- Removing incomplete or inconsistent records.
+- Converting expense values into numeric format.
+- Standardising department and vendor names.
+- Creating calculated measures for total expenses, paid expenses, pending expenses and monthly expense trends.
+- Examining expense distribution across departments, vendors and cost centres.
 
-- Monitor expense trends in real time
-- Identify departments with high operational costs
-- Track pending payments and manage financial obligations
-- Evaluate vendor dependency and spending concentration
+## Key Performance Indicators
 
----
+The existing dashboard documentation reports the following:
+
+| KPI | Reported value |
+|---|---:|
+| Total expenses | Approximately ₦1.55 billion |
+| Paid expenses | ₦578.80 million |
+| Pending expenses | ₦966.95 million |
+| Pending expense percentage | 62.56% |
+| Monthly expense growth | 9% |
+
+**Calculation note:** Paid and pending expenses sum to approximately ₦1,545.75 million. The ₦1.55 billion total is a rounded figure. The 62.56% pending share is calculated against the combined paid and pending amount.
+
+## Key Findings
+
+### 1. Departmental Spending
+
+Operations and IT were reported to account for approximately 77% of total expenses.
+
+This indicates that expenditure is concentrated in these departments and makes them important areas for further cost analysis.
+
+### 2. Payment Status
+
+Approximately 62.56% of recorded expenses were classified as pending.
+
+This indicates a substantial outstanding payment balance in the dataset.
+
+A pending status does not establish that a payment is overdue. Payment due dates would be needed to assess payment delays.
+
+### 3. Vendor Spending Concentration
+
+Local ISP, Google Cloud and generator fuel were identified among the major spending vendors or categories.
+
+These expenses highlight the importance of monitoring recurring technology infrastructure and operational utility costs.
+
+### 4. Monthly Expense Trend
+
+The dashboard identifies May as the month with the highest recorded expense activity.
+
+Further transaction-level analysis would be required to establish the reasons for the increase.
+
+## Management Recommendations
+
+Based on the reported findings, management could:
+
+- Review spending within Operations and IT.
+- Monitor outstanding expenses and reconcile payment records.
+- Review recurring vendor expenditure for possible cost efficiencies.
+- Investigate the May expense peak.
+- Introduce periodic departmental and vendor spending reviews.
+- Improve payment-status reporting by incorporating due dates and payment dates.
 
 ## Dashboard Preview
 
-![Dashboard](brightcoresolutionsltd.png)
+![Brightcore Expense Analysis Dashboard](brightcoresolutionsltd.png)
 
----
-## Author
+An additional dashboard image is available in the repository:
 
-**Favour Arigbo**  
-Data Analytics Portfolio Project
+`brightocoresolutions.png`
+
+## Limitations
+
+- The underlying expense dataset is not currently included in the public repository.
+- The Power BI report file is not currently included in the public repository.
+- The results are reported from the existing dashboard documentation and have not been independently recalculated from source transactions.
+- Pending payment status does not establish that an expense is overdue.
+- The cause of the May expense peak has not been established.
+- The reported figures should not be treated as independently audited company accounts.
+
+## Project Outcome
+
+This project demonstrates the application of Power BI, Excel and DAX to financial and operational expense reporting.
+
+It highlights how business intelligence dashboards can support spending visibility, departmental cost analysis, vendor monitoring and management reporting.
